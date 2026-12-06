@@ -1,0 +1,1 @@
+Eight supplied artwork images are stored locally.

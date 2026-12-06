@@ -1,0 +1,1 @@
+Extract the entire folder and open index.html. Eight supplied images are local. The Sugar Shack uses a remote image and the homepage falls back to Aaron Douglas if it fails. Review artwork rights before public distribution.
